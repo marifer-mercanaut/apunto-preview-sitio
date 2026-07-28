@@ -1,0 +1,1836 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto — vista previa de copy</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <style type="text/tailwindcss">
+    @theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --color-primary: var(--bg-primary);
+  
+  /* Front.com Color Palette */
+  --color-violet-50: #f5f3ff;
+  --color-violet-100: #ede9fe;
+  --color-violet-200: #ddd6fe;
+  --color-violet-300: #c4b5fd;
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #7c3aed;
+  --color-violet-700: #6d28d9;
+  --color-violet-800: #5b21b6;
+  --color-violet-900: #4c1d95;
+  
+  --color-citron-100: #fef3c7;
+  --color-citron-300: #fcd34d;
+  --color-citron-500: #f59e0b;
+  --color-citron-600: #d97706;
+  --color-citron-900: #78350f;
+  
+  /* Brand Colors */
+  --color-brand-primary: #da456e;
+  --color-brand-secondary: #071629;
+  --color-brand-cta: #68eaae;
+  
+  /* Typography */
+  --font-size-12: 0.75rem;
+  --line-height-16: 1rem;
+  --font-size-14: 0.875rem;
+  --line-height-20: 1.25rem;
+  
+  /* Spacing */
+  --spacing-container-mobile: 1rem;
+  --spacing-container-desktop: 2rem;
+  --max-width-grid: 1200px;
+  --height-header-mobile: 3rem;
+  --height-header-desktop: 2.5rem;
+}
+  </style>
+  <style>
+    body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    /* Front.com Custom CSS Classes */
+
+/* Typography */
+.text-h1 { font-size: 32px; line-height: 38px; font-weight: 600; }
+.text-h2 { font-size: 28px; line-height: 34px; font-weight: 600; }
+.text-h3 { font-size: 24px; line-height: 30px; font-weight: 600; }
+.text-h4 { font-size: 20px; line-height: 26px; font-weight: 600; }
+.text-p1 { font-size: 18px; line-height: 26px; }
+.text-p2 { font-size: 16px; line-height: 24px; }
+.text-caption1 { font-size: 14px; line-height: 20px; }
+
+/* Colors */
+.bg-white-100 { background-color: #fafafa; }
+
+/* Brand Colors */
+.bg-brand-primary { background-color: #da456e; }
+.bg-brand-secondary { background-color: #071629; }
+.bg-brand-light-pink { background-color: #EFE0E5;}
+.bg-brand-cta { background-color: #68eaae; }
+.bg-brand-cta-dark { background-color: #0d5a36; }
+.text-brand-primary { color: #da456e; }
+.text-brand-secondary { color: #071629; }
+.text-brand-cta { color: #68eaae; }
+.text-brand-cta-dark { color: #0d5a36; }
+.border-brand-primary { border-color: #da456e; }
+.border-brand-secondary { border-color: #071629; }
+.border-brand-cta { border-color: #68eaae; }
+.border-brand-cta-dark { border-color: #0d5a36; }
+.hover\:text-brand-cta:hover { color: #68eaae; }
+.hover\:bg-brand-cta:hover { background-color: #68eaae; }
+.hover\:text-brand-secondary:hover { color: #071629; }
+.hover\:bg-brand-light-pink:hover { background-color: #EFE0E5; }
+.hover\:opacity-90:hover { opacity: 0.9; }
+.text-blue-900 { color: #1e3a8a; }
+.text-blue-1000 { color: #0f1729; }
+.text-citron-900 { color: #365314; }
+.text-gray-500 { color: #6b7280; }
+.text-gray-700 { color: #374151; }
+.text-gray-800 { color: #1f2937; }
+.text-gray-900 { color: #111827; }
+
+/* Font Weights */
+.font-400 { font-weight: 400; }
+.font-500 { font-weight: 500; }
+
+/* Custom Layout */
+.px-container-desktop { padding-left: 24px; padding-right: 24px; }
+.px-container-mobile { padding-left: 16px; padding-right: 16px; }
+
+/* Border Radius */
+.rounded-10 { border-radius: 10px; }
+.rounded-20 { border-radius: 20px; }
+.rounded-40 { border-radius: 40px; }
+
+/* Max Width */
+.max-w-256 { max-width: 1024px; }
+
+/* Additional Front-specific classes */
+.bg-citron-100 { background-color: #f7fee7; }
+.bg-citron-300 { background-color: #bef264; }
+.bg-citron-500 { background-color: #84cc16; }
+.bg-citron-600 { background-color: #d97706; }
+.bg-citron-900 { background-color: #78350f; }
+.text-citron-300 { color: #bef264; }
+.bg-violet-50 { background-color: #f5f3ff; }
+.bg-violet-600 { background-color: #7c3aed; }
+.bg-violet-700 { background-color: #6d28d9; }
+.bg-violet-800 { background-color: #5b21b6; }
+.bg-violet-900 { background-color: #4c1d95; }
+.text-violet-200 { color: #ddd6fe; }
+.text-violet-300 { color: #c4b5fd; }
+.text-violet-600 { color: #7c3aed; }
+
+/* Additional Typography */
+.text-18 { font-size: 18px; line-height: 26px; }
+.text-30\/36 { font-size: 30px; line-height: 36px; }
+.text-36\/42 { font-size: 36px; line-height: 42px; }
+.text-12\/16 { font-size: 12px; line-height: 16px; }
+.text-14\/20 { font-size: 14px; line-height: 20px; }
+.text-15\/19 { font-size: 15px; line-height: 19px; }
+.text-16\/20 { font-size: 16px; line-height: 20px; }
+.text-17\/24 { font-size: 17px; line-height: 24px; }
+.text-20\/28 { font-size: 20px; line-height: 28px; }
+
+/* Additional Font Weights */
+.font-600 { font-weight: 600; }
+.font-700 { font-weight: 700; }
+
+/* Additional Colors */
+.text-citron-900 { color: #365314; }
+.text-blue-1000 { color: #0c1844; }
+.bg-violet-600 { background-color: #7c3aed; }
+.bg-violet-700 { background-color: #6d28d9; }
+.bg-violet-300 { background-color: #c4b5fd; }
+.bg-violet-50 { background-color: #f5f3ff; }
+
+/* Spacing Utilities */
+.space-y-4 > * + * { margin-top: 1rem; }
+
+/* Hover Effects */
+.hover-lift:hover { transform: translateY(-2px); transition: transform 0.2s; }
+.hover-scale:hover { transform: scale(1.05); transition: transform 0.2s; }
+
+/* Patrón de cuadrícula sutil para fondos de hero (usado por .bg-grid-slate-100) */
+.bg-grid-slate-100 {
+  background-image:
+    linear-gradient(to right, rgba(100, 116, 139, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(100, 116, 139, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Reveal-on-scroll (controlador reveal_controller.js) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-zoom { transform: scale(0.96); }
+.reveal-zoom.is-visible { transform: scale(1); }
+.reveal-left { transform: translateX(-28px); }
+.reveal-left.is-visible { transform: translateX(0); }
+.reveal-right { transform: translateX(28px); }
+.reveal-right.is-visible { transform: translateX(0); }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Flotación suave para mockups/visuales del hero */
+@keyframes apFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+.ap-float { animation: apFloat 6s ease-in-out infinite; }
+
+/* Blob de gradiente decorativo (atmósfera de fondo) */
+.ap-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(64px);
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 0;
+}
+@keyframes apPulseBlob {
+  0%, 100% { transform: scale(1); opacity: 0.45; }
+  50% { transform: scale(1.15); opacity: 0.65; }
+}
+.ap-blob-animated { animation: apPulseBlob 10s ease-in-out infinite; }
+
+/* Brillo sutil al pasar el mouse en tarjetas */
+.ap-card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+.ap-card-hover:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -20px rgba(7, 22, 41, 0.22); }
+
+/* AI Summary block ("Pregúntale a la IA sobre Apunto") */
+.ai-chip { background-color: rgba(255, 255, 255, 0.04); color: #ffffff; }
+.ai-chip:hover { background-color: rgba(255, 255, 255, 0.10); }
+.ai-chip-active { background-color: #68eaae; color: #071629; border-color: #68eaae !important; }
+.ai-answer { animation: aiAnswerFade 0.3s ease-in-out; }
+@keyframes aiAnswerFade {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* AI Intelligence Animations */
+.ai-intelligence-content {
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.ai-intelligence-tab {
+  transition: background-color 0.2s ease-in-out, border-radius 0.2s ease-in-out;
+}
+
+.ai-intelligence-image {
+  transition: opacity 0.15s ease-in-out;
+}
+
+.ai-intelligence-icon {
+  transition: transform 0.2s ease-in-out;
+}
+
+.ai-intelligence-icon-line {
+  transition: opacity 0.2s ease-in-out;
+}
+
+/* Mobile accordion specific styles */
+.ai-mobile-content {
+  transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+  will-change: opacity, transform;
+}
+
+.ai-mobile-image {
+  transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* Desktop tab specific styles */
+.ai-desktop-tab {
+  transition: background-color 0.2s ease-in-out;
+}
+
+.ai-desktop-content {
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+  will-change: opacity, transform;
+}
+
+/* Main image transition */
+.ai-main-image {
+  transition: opacity 0.15s ease-in-out;
+}
+
+/* Additional Border Radius */
+.rounded-40 { border-radius: 2.5rem; }
+
+/* Max Width */
+.max-w-grid { max-width: 1200px; }
+
+/* Utility Classes */
+.tracking-tight { letter-spacing: -0.025em; }
+
+/*
+  Marketing site typography matches Apunto product / tailwind @theme --font-sans.
+  Inter is loaded in app/views/application/_head.html.erb (rsms.me/inter).
+*/
+.font-cascadia {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Historical alias: use Inter (same as body / font-sans). */
+.font-montserrat {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Footer: align list items with column titles (override base.css ul styles) */
+footer.bg-white ul {
+  list-style: none;
+  list-style-position: outside;
+  padding-left: 0;
+  margin-left: 0;
+} 
+    /* Hotwire's version of data-disable-with */
+button                  .when-disabled { display: none; }
+button[disabled]        .when-disabled { display: initial; }
+button                  .when-enabled { display: initial; }
+button[disabled]        .when-enabled { display: none; }
+
+.btn {
+  display: inline-flex;
+  padding: 8px 12px;
+  text-decoration: none;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+
+  &:hover,
+  &:focus {
+    cursor: pointer;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--base-border-focus);
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 60%;
+    cursor: not-allowed;
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.btn-outline {
+  box-shadow: 0 0 #0000;
+}
+
+.btn-xs {
+  padding: 4px 8px;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.btn-sm {
+  padding: 4px 8px;
+}
+
+.btn-small {
+  padding: 4px 8px;
+}
+
+.btn-lg {
+  padding: 10px 14px;
+}
+
+.btn-large {
+  padding: 10px 14px;
+}
+
+.btn-xl {
+  padding: 12px 16px;
+}
+
+.btn-icon {
+  padding: 8px;
+  border-radius: 50%;
+
+  &.btn-xs {
+    padding: 4px;
+  }
+
+  &.btn-sm {
+    padding: 10px;
+  }
+
+  &.btn-lg {
+    padding: 12px;
+  }
+
+  &.btn-xl {
+    padding: 14px;
+  }
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.btn-expanded {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.btn-block {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.btn-primary {
+  background: var(--bg-primary);
+  color: var(--text-on-primary);
+
+  &:hover {
+    background: var(--bg-primary-hover);
+    color: var(--text-on-primary);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-primary);
+    color: var(--text-on-primary);
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-primary-hover);
+
+    &:hover {
+      background: var(--bg-primary-hover);
+      color: var(--text-on-primary);
+      border: 1px solid var(--bg-primary-hover);
+    }
+  }
+}
+
+.btn-secondary {
+  background: var(--bg-secondary);
+  color: var(--text-on-secondary);
+  border: 1px solid var(--border-secondary);
+
+  &:hover {
+    background: var(--bg-secondary-hover);
+    color: var(--text-on-secondary-hover);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-secondary);
+    color: var(--text-on-secondary);
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-on-secondary);
+    border: 1px solid var(--border-secondary);
+
+    &:hover {
+      background: var(--bg-secondary-hover);
+      color: var(--text-on-secondary-hover);
+    }
+  }
+}
+
+.btn-tertiary {
+  background: var(--bg-secondary);
+  color: var(--text-on-secondary);
+  border: 1px solid var(--border-secondary);
+
+  &:hover {
+    background: var(--bg-secondary-hover);
+    color: var(--text-on-secondary-hover);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-secondary);
+    color: var(--text-on-secondary);
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-on-secondary);
+    border: 1px solid var(--border-secondary);
+
+    &:hover {
+      background: var(--bg-secondary-hover);
+      color: var(--text-on-secondary-hover);
+    }
+  }
+}
+
+.btn-danger {
+  background: var(--bg-danger);
+  color: var(--text-on-danger);
+
+  &:hover {
+    background: var(--bg-danger-hover);
+    color: var(--text-on-danger);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-danger);
+    color: var(--text-on-danger);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--border-danger-focus);
+    outline-offset: 2px;
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-danger);
+    border: 1px solid var(--border-danger);
+
+    &:hover {
+      background: var(--bg-danger-hover);
+      color: var(--text-on-danger);
+      border: 1px solid var(--bg-danger-hover);
+    }
+  }
+}
+
+.btn-success {
+  background: var(--bg-success);
+  color: var(--text-on-success);
+
+  &:hover {
+    background: var(--bg-success-hover);
+    color: var(--text-on-success);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-success);
+    color: var(--text-on-success);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--border-success-focus);
+    outline-offset: 2px;
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-success);
+    border: 1px solid var(--border-success);
+
+    &:hover {
+      background: var(--bg-success-hover);
+      color: var(--text-on-success);
+      border: 1px solid var(--bg-success-hover);
+    }
+  }
+}
+
+.btn-light {
+  background: var(--bg-light);
+  color: var(--text-on-light);
+  border: 1px solid var(--border-light);
+
+  &:hover {
+    background: var(--bg-light-hover);
+    color: var(--text-on-light);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-light);
+    color: var(--text-on-light);
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-on-light-outline);
+    border: 1px solid var(--border-light);
+
+    &:hover {
+      background: var(--bg-light-hover);
+      color: var(--text-on-light);
+    }
+  }
+}
+
+.btn-white {
+  background: var(--bg-light);
+  color: var(--text-on-light);
+  border: 1px solid var(--border-light);
+
+  &:hover {
+    background: var(--bg-light-hover);
+    color: var(--text-on-light);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-light);
+    color: var(--text-on-light);
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-on-light-outline);
+    border: 1px solid var(--border-light);
+
+    &:hover {
+      background: var(--bg-light-hover);
+      color: var(--text-on-light);
+    }
+  }
+}
+
+.btn-gray {
+  background: var(--bg-light);
+  color: var(--text-on-light);
+  border: 1px solid var(--border-light);
+
+  &:hover {
+    background: var(--bg-light-hover);
+    color: var(--text-on-light);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-light);
+    color: var(--text-on-light);
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-on-light-outline);
+    border: 1px solid var(--border-light);
+
+    &:hover {
+      background: var(--bg-light-hover);
+      color: var(--text-on-light);
+    }
+  }
+}
+
+.btn-dark {
+  background: var(--bg-dark);
+  color: var(--text-on-dark);
+  border: 1px solid var(--bg-dark);
+
+  &:hover {
+    background: var(--bg-dark-hover);
+    color: var(--text-on-dark);
+    border: 1px solid var(--bg-dark-hover);
+  }
+
+  &:disabled:hover {
+    background: var(--bg-dark);
+    color: var(--text-on-dark);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--border-dark-focus);
+    outline-offset: 2px;
+  }
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--text-on-dark-outline);
+    border: 1px solid var(--border-dark);
+
+    &:hover {
+      background: var(--bg-dark-hover);
+      color: var(--text-on-dark);
+    }
+  }
+}
+
+.btn-link {
+  background: transparent;
+  color: var(--text-primary);
+  box-shadow: 0 0 #0000;
+
+  &:hover {
+    color: var(--text-primary-hover);
+  }
+
+  &:disabled:hover {
+    background: transparent;
+    color: var(--text-primary);
+  }
+
+  &.btn-icon {
+    background: var(--base-bg-lowest);
+    border: 1px solid var(--border-primary-hover);
+
+    &:hover {
+      background: var(--base-bg-low);
+    }
+  }
+}
+
+    /* .swiper-slide {
+  width: 100% !important;
+} */
+
+/* .swiper-slide div:first-child{
+  width: 250px;
+  min-width: 0px;
+} */
+
+.swiper-wrapper{
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important; 
+}
+
+/* .swiper-slide .mobile-carousel-card {
+  width: 250px;
+  min-width: 0px;
+} */
+    /* Scale CX Interactive Component */
+
+/* Slide states */
+.scale-slide {
+  transition: all 0.2s ease-in-out;
+}
+
+.scale-slide.active {
+  background-color: rgb(239 246 255) !important; /* bg-blue-50 */
+  border-color: rgb(59 130 246) !important; /* border-blue-500 */
+}
+
+.scale-slide.active .h4 {
+  color: rgb(30 64 175) !important; /* text-blue-800 */
+}
+
+/* Content visibility */
+.scale-slide-content {
+  display: none;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease-in-out;
+}
+
+.scale-slide-content.active {
+  display: block !important;
+  opacity: 1 !important;
+  max-height: 200px !important;
+  transform: translateY(0) !important;
+}
+
+/* Mobile: Show all content regardless of active state */
+@media (max-width: 767px) {
+  .scale-slide-content {
+    display: block !important;
+    opacity: 1 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    transform: translateY(0) !important;
+  }
+}
+
+/* Image transitions */
+[data-scale-cx-target="image"] {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.4s ease-in-out;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+[data-scale-cx-target="image"].active {
+  opacity: 1 !important;
+  transform: scale(1) !important;
+  position: relative !important;
+}
+
+/* Hover effects */
+.scale-slide:hover:not(.active) {
+  background-color: rgb(248 250 252); /* bg-slate-50 */
+  border-color: rgb(203 213 225); /* border-slate-300 */
+}
+
+.scale-slide.active:hover {
+  background-color: rgb(219 234 254); /* bg-blue-100 */
+  border-color: rgb(37 99 235); /* border-blue-600 */
+}
+
+/* Smooth transitions for all interactive elements */
+.scale-slide .h4,
+.scale-slide .text-gray-700 {
+  transition: color 0.2s ease-in-out;
+} 
+
+    /* Las secciones con .reveal arrancan invisibles y Stimulus les pone
+       .is-visible al hacer scroll. Sin Stimulus se quedarían en blanco,
+       así que aquí las mostramos ya reveladas. */
+    .reveal, .reveal-zoom, .reveal-left, .reveal-right {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    /* El navbar del sitio va fijo arriba, como en producción */
+
+    /* Las pestañas del hero llevan bg-brand-secondary y bg-brand-cta a la
+       vez. En el CSS compilado del sitio gana el azul marino y el verde
+       queda solo en la barrita de abajo; aquí lo forzamos con más
+       especificidad para que se vea igual. */
+    #hero-tabs .flex.flex-col.items-center.bg-brand-secondary { background-color: #071629; }
+  </style>
+</head>
+<body>
+  <nav class='fixed top-0 left-0 right-0 z-20 bg-white text-gray-900 shadow-md' data-controller='toggle navbar-scroll' data-navbar-scroll-target='navbar'>
+<div class='mx-auto max-w-grid px-container-mobile'>
+<div class='flex items-center justify-between h-16'>
+<div class='flex items-center'>
+<a href="home.html" class="flex items-center"><span data-navbar-scroll-target='logoImg' id='navbar-logo-img'>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.3.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg class="fill-current logo-white hidden h-8 w-auto" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="138px" height="27px" viewBox="0 0 138 27" style="enable-background:new 0 0 138 27;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#EE326D;}
+	.st1{fill:#FFFFFF;}
+</style>
+<path class="st0" d="M22.5,20.2L22.5,20.2c-1.7-0.2-3.1-1.7-3.2-3.4c0-1.3,0.2-2.5,0.7-3.7c0.7-1.6,0.9-3.3,0.6-5.1
+	c-0.5-3.6-3.3-6.7-6.8-7.6c-0.6-0.1-1.1-0.2-1.7-0.3c0,0-0.1,0-0.1,0h-1.3c-0.1,0-0.1,0-0.2,0C7.9,0.3,5.7,1.5,4.1,3.6
+	c-2.2,2.8-2.6,6-1.3,9.3c0.5,1.2,0.7,2.4,0.7,3.7c0,1.7-1.2,3.2-2.9,3.5c-0.1,0-0.2,0-0.3,0c-0.2,0-0.4,0.2-0.4,0.5v2
+	c0,0.3,0.2,0.5,0.5,0.5C0.8,23,1,23,1.3,22.9c2.8-0.5,4.9-3,5.1-5.9c0.1-1.8-0.2-3.5-0.9-5.2C5,10.7,4.9,9.5,5.1,8.3
+	c0.5-3.5,4-6,7.4-5.3c4.2,0.8,6.5,5,4.9,9c-0.6,1.5-0.9,3-0.9,4.7c0,3.1,2.1,5.7,5.1,6.4c0.3,0.1,0.6,0.1,0.9,0.1
+	c0.3,0,0.5-0.2,0.5-0.5v-2C23,20.4,22.8,20.2,22.5,20.2L22.5,20.2z"/>
+<path class="st0" d="M16.8,23.9c-1.1-1.2-2-2.6-2.4-4.2c-0.3-1.4-1.5-2.4-2.9-2.4c-1.4,0-2.6,0.9-3,2.3c-0.3,1.1-0.7,2-1.4,2.9
+	C6.8,23,6.4,23.5,6,24c-0.2,0.2,0,0.5,0.2,0.5c0.5,0,0.4,0,0.2,0c1.2,0,1.6,0,2.7,0c0.1,0,0.2-0.1,0.3-0.2c0.8-1.1,1.4-2.4,1.8-3.7
+	c0-0.1,0-0.2,0.1-0.3c0-0.1,0.1-0.1,0.2-0.1c0.1,0,0.1,0.1,0.2,0.1c0,0.1,0,0.2,0.1,0.2c0.4,1.4,0.9,2.6,1.7,3.8
+	c0.1,0.1,0.2,0.2,0.4,0.2c0.9,0,1.7,0,2.6,0h0.1C16.9,24.5,17,24.1,16.8,23.9L16.8,23.9L16.8,23.9z"/>
+<path class="st0" d="M15.4,11.9c0-0.8-0.6-1.4-1.4-1.4s-1.4,0.7-1.4,1.4c0,0.8,0.7,1.4,1.4,1.4C14.8,13.3,15.4,12.7,15.4,11.9z"/>
+<path class="st0" d="M10.4,11.9c0-0.8-0.6-1.4-1.4-1.4c-0.8,0-1.4,0.6-1.4,1.4c0,0.8,0.6,1.4,1.4,1.4C9.8,13.3,10.4,12.7,10.4,11.9
+	L10.4,11.9z"/>
+<path class="st1" d="M137.4,8.3c-0.4-1-0.9-1.9-1.6-2.6c-0.7-0.7-1.5-1.3-2.5-1.7c-1-0.4-2.1-0.6-3.4-0.6c-0.1,0-0.1,0-0.2,0
+	c-0.1,0-0.1,0-0.2,0c-1.3,0-2.4,0.2-3.4,0.6c-1,0.4-1.8,0.9-2.5,1.7c-0.7,0.7-1.2,1.6-1.6,2.6c-0.4,1-0.6,2.2-0.6,3.5
+	c0,1.3,0.2,2.4,0.6,3.5c0.4,1,0.9,1.9,1.6,2.6c0.7,0.7,1.5,1.3,2.5,1.7c1,0.4,2.1,0.6,3.4,0.6c0.1,0,0.1,0,0.2,0c0.1,0,0.1,0,0.2,0
+	c1.3,0,2.4-0.2,3.4-0.6c1-0.4,1.8-0.9,2.5-1.7c0.7-0.7,1.2-1.6,1.6-2.6c0.4-1,0.6-2.2,0.6-3.5C138,10.5,137.8,9.3,137.4,8.3z
+	 M129.7,16.4c-2.9,0-4.4-1.5-4.4-4.6c0-1.1,0.2-2.1,0.6-2.8c0.7-1.2,1.9-1.8,3.8-1.8c2.9,0,4.4,1.5,4.4,4.6c0,1.1-0.2,2.1-0.6,2.8
+	C132.8,15.8,131.6,16.4,129.7,16.4z"/>
+<path class="st1" d="M32,11.8c0-1.3,0.2-2.4,0.6-3.5c0.4-1,0.9-1.9,1.6-2.6s1.5-1.3,2.5-1.7c1-0.4,2.1-0.6,3.4-0.6
+	c1.6,0,3,0.3,4.2,0.9C44.6,4.5,45,4.3,45,4v0c0-0.2,0.3-0.4,0.5-0.4h2.3c0.3,0,0.5,0.2,0.5,0.5v15.4c0,0.3-0.2,0.5-0.5,0.5h-2.3
+	c-0.3,0-0.5-0.2-0.5-0.4c-0.1-0.3-0.4-0.5-0.7-0.4c-1.2,0.6-2.6,0.9-4.2,0.9c-1.3,0-2.4-0.2-3.4-0.6c-1-0.4-1.8-0.9-2.5-1.7
+	c-0.7-0.7-1.2-1.6-1.6-2.6C32.2,14.2,32,13.1,32,11.8L32,11.8z M40.3,16.4c2.9,0,4.4-1.5,4.4-4.6c0-3.1-1.5-4.6-4.4-4.6
+	s-4.4,1.5-4.4,4.6C35.9,14.9,37.3,16.4,40.3,16.4z"/>
+<path class="st1" d="M52.7,3.6h2.3c0.2,0,0.5,0.2,0.5,0.4l0,0c0.1,0.3,0.4,0.5,0.7,0.4c1.2-0.6,2.6-0.9,4.2-0.9
+	c1.3,0,2.4,0.2,3.4,0.6c1,0.4,1.8,0.9,2.5,1.7c0.7,0.7,1.2,1.6,1.6,2.6c0.4,1,0.6,2.2,0.6,3.5c0,1.3-0.2,2.4-0.6,3.5
+	s-0.9,1.9-1.6,2.6c-0.7,0.7-1.5,1.3-2.5,1.7c-1,0.4-2.1,0.6-3.4,0.6c-1.4,0-2.6-0.4-3.7-1C56.4,19,56,19.3,56,19.6v6
+	c0,0.3-0.2,0.5-0.5,0.5h-2.8c-0.3,0-0.5-0.2-0.5-0.5V4.1C52.1,3.8,52.4,3.6,52.7,3.6L52.7,3.6z M55.8,11.8c0,3.1,1.5,4.6,4.4,4.6
+	s4.4-1.5,4.4-4.6c0-3.1-1.5-4.6-4.4-4.6C57.3,7.2,55.8,8.7,55.8,11.8z"/>
+<path class="st1" d="M72.8,3.6h2.7c0.3,0,0.5,0.2,0.5,0.5v8.5c0,0.6,0.1,1.2,0.1,1.7c0.1,0.5,0.3,0.9,0.5,1.2c0.3,0.3,0.6,0.6,1,0.7
+	c0.4,0.2,1,0.2,1.7,0.2c1.1,0,2-0.3,2.8-0.8c0.3-0.2,0.5-0.4,0.7-0.6c0.2-0.2,0.3-0.5,0.4-0.7c0.1-0.3,0.2-0.5,0.2-0.8
+	c0-0.3,0.1-0.5,0.1-0.7V4.1c0-0.3,0.2-0.5,0.5-0.5h2.7c0.3,0,0.5,0.2,0.5,0.5v15.3c0,0.3-0.2,0.5-0.5,0.5h-2.2
+	c-0.2,0-0.5-0.2-0.5-0.4l0-0.1c-0.1-0.3-0.4-0.5-0.7-0.4c-0.4,0.2-0.9,0.4-1.4,0.6c-0.8,0.3-1.7,0.4-2.8,0.4c-4.6,0-6.8-2.3-6.8-7
+	v-9C72.3,3.8,72.5,3.6,72.8,3.6L72.8,3.6z"/>
+<path class="st1" d="M91.2,19.5V4.1c0-0.3,0.2-0.5,0.5-0.5H94c0.2,0,0.5,0.2,0.5,0.4l0,0.1c0.1,0.3,0.4,0.5,0.7,0.4
+	c0.4-0.2,0.9-0.4,1.4-0.6c0.8-0.3,1.7-0.4,2.8-0.4c2.2,0,3.9,0.6,5.1,1.8c1.2,1.2,1.8,2.9,1.8,5.2v9c0,0.3-0.2,0.5-0.5,0.5H103
+	c-0.3,0-0.5-0.2-0.5-0.5V11c0-0.6-0.1-1.2-0.1-1.7c-0.1-0.5-0.3-0.9-0.5-1.2c-0.2-0.3-0.6-0.6-1-0.7c-0.4-0.2-1-0.2-1.7-0.2
+	c-1.1,0-2,0.3-2.8,0.8c-0.6,0.4-0.9,0.8-1.1,1.4c-0.1,0.5-0.2,1-0.3,1.5v8.6c0,0.3-0.2,0.5-0.5,0.5h-2.7
+	C91.5,20,91.2,19.7,91.2,19.5z"/>
+<path class="st1" d="M117,16.4h-1.3c-0.9,0-1.7-0.6-1.7-1.7v-7c0-0.3,0.2-0.5,0.5-0.5h2.5c0.3,0,0.5-0.2,0.5-0.5V4
+	c0-0.3-0.2-0.5-0.5-0.5h-2.5c-0.3,0-0.5-0.2-0.5-0.5V0.5c0-0.3-0.2-0.5-0.5-0.5h-2.7c-0.3,0-0.5,0.2-0.5,0.5v14
+	c0,2.3,0.5,3.8,1.5,4.5c1,0.7,2,1,3.5,1h1.8c0.3,0,0.5-0.2,0.5-0.5v-2.6C117.5,16.6,117.2,16.4,117,16.4L117,16.4z"/>
+</svg>
+
+<svg class="fill-current logo-dark h-8 w-auto" width="138" height="27" viewBox="0 0 138 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.5416 20.1556H22.5371C20.8338 19.9882 19.4252 18.4224 19.3847 16.7073C19.3532 15.4041 19.5827 14.1664 20.0913 12.9672C20.7821 11.3404 20.9621 9.64338 20.7033 7.89435C20.1655 4.27187 17.4024 1.18562 13.8652 0.291881C13.3027 0.149334 12.7559 0.110869 12.1821 0.00678792C12.1551 0.00226264 12.1304 0 12.1034 0H10.76C10.7015 0 10.6475 0.00905056 10.598 0.0158385C7.94515 0.298669 5.74229 1.4594 4.12671 3.58629C1.9621 6.43495 1.56158 9.58455 2.84414 12.9265C3.30092 14.1211 3.58668 15.3339 3.57093 16.6146C3.54843 18.3297 2.34912 19.7823 0.668284 20.1126C0.578279 20.1307 0.488275 20.1443 0.39827 20.1579C0.168759 20.1895 0 20.3864 0 20.6194V22.5812C0 22.8595 0.238512 23.0744 0.513026 23.0427C0.780789 23.0133 1.04405 22.9816 1.30282 22.9319C4.06596 22.4024 6.25082 19.8931 6.42182 17.0739C6.52983 15.2819 6.21256 13.5645 5.53078 11.9128C5.04926 10.7408 4.90975 9.53703 5.09651 8.28353C5.61853 4.81264 9.08371 2.31242 12.5241 2.93465C16.7071 3.69037 19.045 7.95318 17.4181 11.897C16.7993 13.3971 16.4911 14.9402 16.5068 16.5648C16.5383 19.6397 18.5949 22.2463 21.5808 22.916C21.8666 22.9794 22.1569 23.0133 22.4494 23.0427C22.7216 23.0721 22.9602 22.8549 22.9602 22.5812V20.6217C22.9602 20.3819 22.7802 20.1828 22.5439 20.1579L22.5416 20.1556Z" fill="#EE326D"/>
+<path d="M16.8193 23.8775C15.7528 22.6353 14.8437 21.3026 14.4454 19.678C14.0989 18.2661 12.9109 17.3204 11.5023 17.3068C10.0982 17.2932 8.88767 18.2164 8.5254 19.6283C8.25313 20.6894 7.80536 21.6646 7.16408 22.5448C6.79956 23.0448 6.39454 23.5336 5.99402 24.0246C5.83426 24.2214 5.97377 24.5178 6.22803 24.5178C6.70055 24.5178 6.5948 24.5178 6.41254 24.5178C7.57135 24.5178 8.00112 24.5246 9.15993 24.511C9.25893 24.511 9.38719 24.416 9.45019 24.3278C10.276 23.1964 10.8745 21.952 11.2413 20.5967C11.2683 20.5016 11.2885 20.3998 11.3358 20.3138C11.365 20.2618 11.4438 20.2052 11.4978 20.2075C11.554 20.2075 11.6238 20.2686 11.6576 20.3206C11.6981 20.3885 11.7071 20.4745 11.7273 20.5537C12.0851 21.9113 12.6724 23.1602 13.4756 24.3097C13.5792 24.459 13.6872 24.5223 13.8717 24.5201C14.7402 24.511 15.611 24.5178 16.4795 24.5201H16.5336C16.8576 24.5201 17.0331 24.1377 16.8193 23.8888L16.8148 23.882L16.8193 23.8775Z" fill="#EE326D"/>
+<path d="M15.4221 11.8931C15.4221 11.0853 14.7853 10.4473 13.9775 10.4473C13.1697 10.4473 12.5532 11.1057 12.5554 11.8954C12.5577 12.685 13.2057 13.3276 13.9932 13.3276C14.783 13.3276 15.4221 12.6873 15.4221 11.8931Z" fill="#EE326D"/>
+<path d="M10.3866 11.8773C10.3843 11.0763 9.75653 10.4495 8.95099 10.4473C8.16795 10.445 7.53117 11.0944 7.53567 11.8954C7.53792 12.6918 8.17695 13.3299 8.97124 13.3276C9.76328 13.3254 10.3911 12.6805 10.3866 11.8795V11.8773Z" fill="#EE326D"/>
+<path d="M137.438 8.31808C137.057 7.29298 136.517 6.41776 135.819 5.6951C135.119 4.97244 134.27 4.4184 133.27 4.03566C132.269 3.65292 131.14 3.46289 129.881 3.46289C129.825 3.46289 129.775 3.46557 129.721 3.46824C129.663 3.46824 129.607 3.46289 129.546 3.46289C128.287 3.46289 127.158 3.65292 126.157 4.03566C125.159 4.4184 124.308 4.96977 123.608 5.6951C122.908 6.41776 122.367 7.29298 121.989 8.31808C121.609 9.34319 121.42 10.4994 121.42 11.7842C121.42 13.0689 121.609 14.2251 121.989 15.2502C122.37 16.2754 122.91 17.1506 123.608 17.8732C124.308 18.5959 125.157 19.1499 126.157 19.5327C127.158 19.9154 128.287 20.1054 129.546 20.1054C129.602 20.1054 129.652 20.1028 129.706 20.1001C129.764 20.1001 129.82 20.1054 129.881 20.1054C131.14 20.1054 132.269 19.9154 133.27 19.5327C134.268 19.1499 135.119 18.5986 135.819 17.8732C136.519 17.1506 137.06 16.2754 137.438 15.2502C137.818 14.2251 138.007 13.0689 138.007 11.7842C138.007 10.4994 137.818 9.34319 137.438 8.31808ZM129.732 16.3664C126.794 16.3664 125.324 14.8381 125.324 11.7842C125.324 10.6386 125.529 9.70719 125.937 8.98721C126.621 7.79616 127.874 7.20198 129.695 7.20198C132.633 7.20198 134.103 8.73027 134.103 11.7842C134.103 12.9297 133.898 13.8611 133.49 14.5811C132.806 15.7722 131.553 16.3664 129.732 16.3664Z" fill="#252525"/>
+<path d="M32 11.7842C32 10.4968 32.189 9.34319 32.5696 8.31808C32.9502 7.29298 33.4879 6.41776 34.1879 5.6951C34.8879 4.97244 35.737 4.4184 36.7378 4.03566C37.7359 3.65292 38.8672 3.46289 40.1261 3.46289C41.7072 3.46289 43.0939 3.76801 44.2837 4.37826C44.5925 4.53617 44.9624 4.34346 45.0237 4.00087V3.98481C45.0716 3.73589 45.2872 3.55389 45.54 3.55389H47.7918C48.0793 3.55389 48.3135 3.78942 48.3135 4.07849V19.4631C48.3135 19.7521 48.0793 19.9877 47.7918 19.9877H45.5374C45.2872 19.9877 45.0716 19.8083 45.0263 19.5594C44.9651 19.2195 44.5951 19.0268 44.289 19.182C43.07 19.8003 41.6832 20.1081 40.1261 20.1081C38.8672 20.1081 37.7386 19.9127 36.7378 19.5193C35.737 19.1285 34.8879 18.5745 34.1879 17.8598C33.4879 17.1479 32.9476 16.278 32.5696 15.2529C32.189 14.2278 32 13.0716 32 11.7868V11.7842ZM40.2752 16.3664C43.2137 16.3664 44.683 14.8381 44.683 11.7842C44.683 8.73027 43.2137 7.16986 40.2752 7.16986C37.3367 7.16986 35.8674 8.70885 35.8674 11.7842C35.8674 14.8595 37.3367 16.3664 40.2752 16.3664Z" fill="#252525"/>
+<path d="M52.6601 3.58319H54.9226C55.1701 3.58319 55.383 3.75716 55.4336 4.00072L55.4442 4.0489C55.5135 4.38347 55.8808 4.57082 56.1842 4.41291C57.3633 3.79999 58.7554 3.49219 60.3577 3.49219C61.6167 3.49219 62.7453 3.68222 63.7461 4.06496C64.7442 4.4477 65.5959 4.99906 66.296 5.7244C66.996 6.44706 67.5363 7.32228 67.9143 8.34738C68.2949 9.37248 68.4839 10.5287 68.4839 11.8135C68.4839 13.0982 68.2949 14.2544 67.9143 15.2795C67.5337 16.3046 66.9933 17.1799 66.296 17.9025C65.5959 18.6252 64.7469 19.1792 63.7461 19.562C62.7453 19.9447 61.6167 20.1347 60.3577 20.1347C58.9896 20.1347 57.7679 19.7118 56.6979 19.1765C56.3519 19.0052 55.95 19.2595 55.95 19.6449V25.6082C55.95 25.8973 55.7157 26.1328 55.4283 26.1328H52.6601C52.3727 26.1328 52.1384 25.8973 52.1384 25.6082V4.10511C52.1384 3.81605 52.3727 3.58051 52.6601 3.58051V3.58319ZM55.7983 11.8135C55.7983 14.87 57.2675 16.3956 60.206 16.3956C63.1445 16.3956 64.5845 14.8674 64.5845 11.8135C64.5845 8.75956 63.1259 7.19916 60.206 7.19916C57.2861 7.19916 55.7983 8.73815 55.7983 11.8135Z" fill="#252525"/>
+<path d="M72.8305 3.58471H75.5667C75.8542 3.58471 76.0884 3.82024 76.0884 4.1093V12.5698C76.0884 13.1934 76.139 13.7447 76.2375 14.2292C76.336 14.711 76.5116 15.1151 76.7618 15.4363C77.012 15.7575 77.3501 15.9984 77.7813 16.159C78.2098 16.3195 78.7661 16.3998 79.4448 16.3998C80.5042 16.3998 81.4438 16.1295 82.2636 15.5862C82.5643 15.3854 82.7986 15.1686 82.9689 14.9385C83.1393 14.7083 83.2697 14.4621 83.3575 14.1998C83.448 13.9375 83.5119 13.6832 83.5518 13.4316C83.5918 13.18 83.613 12.9338 83.613 12.6929V4.14142C83.613 3.85236 83.8473 3.61683 84.1347 3.61683H86.871C87.1584 3.61683 87.3926 3.85236 87.3926 4.14142V19.4671C87.3926 19.7562 87.1584 19.9917 86.871 19.9917H84.6298C84.3876 19.9917 84.1747 19.8231 84.1214 19.5822L84.0975 19.4752C84.023 19.1433 83.6583 18.9693 83.3549 19.1245C82.9503 19.3333 82.4871 19.526 81.9628 19.7027C81.1643 19.973 80.2247 20.1095 79.1441 20.1095C74.5872 20.1095 72.3088 17.789 72.3088 13.1452V4.10663C72.3088 3.81756 72.5431 3.58203 72.8305 3.58203V3.58471Z" fill="#252525"/>
+<path d="M91.2227 19.4604V4.10525C91.2227 3.81619 91.4569 3.58066 91.7443 3.58066H93.9855C94.2277 3.58066 94.4406 3.74928 94.4939 3.99016L94.5178 4.09722C94.5924 4.42911 94.957 4.60308 95.2604 4.44785C95.665 4.23908 96.1282 4.04637 96.6525 3.86972C97.451 3.59939 98.3906 3.46289 99.4712 3.46289C101.649 3.46289 103.333 4.06511 104.523 5.27221C105.713 6.47932 106.306 8.19764 106.306 10.4272V19.4604C106.306 19.7495 106.072 19.985 105.785 19.985H103.049C102.761 19.985 102.527 19.7495 102.527 19.4604V10.9999C102.527 10.3576 102.476 9.79819 102.378 9.32713C102.277 8.85606 102.104 8.45726 101.853 8.13608C101.603 7.8149 101.263 7.57401 100.834 7.41342C100.403 7.25283 99.8492 7.17254 99.1705 7.17254C98.1111 7.17254 97.1715 7.44286 96.3517 7.98619C95.7715 8.36894 95.4068 8.8293 95.2578 9.37263C95.1087 9.91596 95.0236 10.4191 95.0023 10.8795V19.4604C95.0023 19.7495 94.768 19.985 94.4806 19.985H91.7443C91.4569 19.985 91.2227 19.7495 91.2227 19.4604Z" fill="#252525"/>
+<path d="M116.953 16.3669H115.633C114.691 16.3508 113.898 15.7513 113.898 14.678V7.69765C113.898 7.40858 114.132 7.17305 114.419 7.17305H116.953C117.241 7.17305 117.475 6.93752 117.475 6.64845V3.96659C117.475 3.67753 117.241 3.44199 116.953 3.44199H114.419C114.132 3.44199 113.898 3.20646 113.898 2.9174V0.524596C113.898 0.235533 113.663 0 113.376 0H110.648C110.36 0 110.126 0.235533 110.126 0.524596V14.4826C110.126 16.7683 110.666 18.2752 111.672 19.0059C112.679 19.7527 113.698 19.9855 115.135 19.9855H116.951C117.238 19.9855 117.472 19.75 117.472 19.4609V16.8888C117.472 16.5997 117.238 16.3642 116.951 16.3642L116.953 16.3669Z" fill="#252525"/>
+</svg>
+
+</span>
+<span class='sr-only'>Apunto</span>
+</a></div>
+<div class='hidden lg:flex items-center space-x-8'>
+<nav class='flex items-center space-x-6'>
+
+
+
+<div class="relative" data-controller="product-dropdown" data-action="mouseenter->product-dropdown#mouseEnter mouseleave->product-dropdown#mouseLeave">
+  <a href="producto.html" class="text-gray-900 hover:text-opacity-80 transition-colors duration-200 font-medium flex items-center group" data-product-dropdown-target="trigger">
+    Producto
+  </a>
+  
+  <!-- Dropdown Menu -->
+  <div 
+    data-product-dropdown-target="menu"
+    data-action="mouseenter->product-dropdown#menuMouseEnter mouseleave->product-dropdown#menuMouseLeave"
+    class="fixed left-1/2 transform -translate-x-1/2 bg-white rounded-xl shadow-xl border border-gray-100 z-50 opacity-0 invisible translate-y-1 transition-all duration-300 ease-out"
+    style="top: 72px; width: calc(100vw - 32px); max-width: 1200px;"
+  >
+    <div class="px-container-mobile py-8">
+      <div class="grid grid-cols-12 gap-8">
+        <!-- Columna 1: Recursos y Acciones -->
+        <div class="col-span-3">
+          <div class="space-y-4">
+            <!-- Vista previa de producto -->
+            <img src="images/shared/historial_de_profit.webp" alt="" class="w-full h-auto" />
+            
+            <!-- Enlaces de acción -->
+            <div class="space-y-3">
+              <a href="agenda-demo.html" class="block bg-brand-secondary text-white text-center py-3 px-4 rounded-lg hover:bg-opacity-90 transition-colors font-medium text-sm">Solicitar demo →</a>
+              <a href="#" class="block border border-gray-200 text-gray-700 text-center py-3 px-4 rounded-lg hover:bg-gray-50 transition-colors font-medium text-sm">Ver casos de éxito →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna 2: Features Principales -->
+        <div class="col-span-4">
+          <h3 class="text-sm font-semibold text-gray-600 uppercase tracking-wider mb-4">Features Principales</h3>
+          <div class="space-y-4">
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-emerald-600 transition-colors">Profit Tracker</h4>
+                  <p class="text-xs text-gray-500 mt-1">Visualiza el profit de cada operación</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="producto.html" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div class="flex-1">
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-blue-600 transition-colors">Cotizador Integrado</h4>
+                  <p class="text-xs text-gray-500 mt-1">Genera cotizaciones precisas automáticamente</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-teal-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-teal-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-teal-600 transition-colors">Workflows Automatizados</h4>
+                  <p class="text-xs text-gray-500 mt-1">Menos clics, más eficiencia operativa</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-pink-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-pink-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-pink-600 transition-colors">Cartas de Instrucciones</h4>
+                  <p class="text-xs text-gray-500 mt-1">Genera instrucciones automáticas sin errores</p>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-rose-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-rose-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-rose-600 transition-colors">Facturación</h4>
+                  <p class="text-xs text-gray-500 mt-1">Timbra CFDI 4.0 ligado al costo de cada servicio</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 3: Gestión y Control -->
+        <div class="col-span-5">
+          <h3 class="text-sm font-semibold text-gray-600 uppercase tracking-wider mb-4">Gestión y Control</h3>
+          <div class="space-y-4">
+            <a href="producto.html" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-orange-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-orange-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div class="flex-1">
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-orange-600 transition-colors">Gestión de Proveedores</h4>
+                  <p class="text-xs text-gray-500 mt-1">Centraliza y califica todos tus transportistas</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-indigo-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-indigo-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-indigo-600 transition-colors">Reportes Operativos</h4>
+                  <p class="text-xs text-gray-500 mt-1">Dashboards y KPIs listos para tus juntas</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="producto.html" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-yellow-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-yellow-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-center space-x-2">
+                    <h4 class="text-sm font-medium text-gray-900 group-hover:text-yellow-600 transition-colors">Evaluaciones 360°</h4>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-yellow-100 text-yellow-800">Próximamente</span>
+                  </div>
+                  <p class="text-xs text-gray-500 mt-1">Recoge feedback de cada carga sin complicarte</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-blue-600 transition-colors">Integraciones</h4>
+                  <p class="text-xs text-gray-500 mt-1">Conecta tu CRM o ERP actual sin reemplazar</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="relative" data-controller="resources-dropdown" data-action="mouseenter->resources-dropdown#mouseEnter mouseleave->resources-dropdown#mouseLeave">
+  <a href="recursos.html" class="text-gray-900 hover:text-opacity-80 transition-colors duration-200 font-medium flex items-center group" data-resources-dropdown-target="trigger">
+    Recursos
+  </a>
+  
+  <!-- Dropdown Menu -->
+  <div 
+    data-resources-dropdown-target="menu"
+    data-action="mouseenter->resources-dropdown#menuMouseEnter mouseleave->resources-dropdown#menuMouseLeave"
+    class="fixed left-1/2 transform -translate-x-1/2 bg-white rounded-xl shadow-xl border border-gray-100 z-50 opacity-0 invisible translate-y-1 transition-all duration-300 ease-out"
+    style="top: 72px; width: calc(100vw - 32px); max-width: 1000px;"
+  >
+    <div class="px-container-mobile py-8">
+      <div class="grid grid-cols-3 gap-8">
+        <!-- Columna 1: Empezar con Apunto -->
+        <div>
+          <div class="space-y-4">
+            <!-- Vista previa de demo -->
+            <img src="images/shared/atencion_cliente.webp" alt="Atención al Cliente" class="rounded-lg shadow-sm w-full" />
+            
+            <!-- Enlaces de acción -->
+            <div class="space-y-3">
+              <a href="agenda-demo.html" class="block bg-brand-secondary text-white text-center py-3 px-4 rounded-lg hover:bg-opacity-90 transition-colors font-medium text-sm">Agendar Demo →</a>
+              <a href="#" class="block border border-gray-200 text-gray-700 text-center py-3 px-4 rounded-lg hover:bg-gray-50 transition-colors font-medium text-sm">Casos de Éxito →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna 2: Acceso y Soporte -->
+        <div>
+          <h3 class="text-sm font-semibold text-gray-600 uppercase tracking-wider mb-4">Acceso y Soporte</h3>
+          <div class="space-y-4">
+            <a href="https://control.apunto.io/" target="_blank" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zm0 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V8zm0 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1v-2z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-emerald-600 transition-colors">Iniciar Sesión</h4>
+                  <p class="text-xs text-gray-500 mt-1">Accede a tu cuenta de Apunto Control</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="https://app.apunto.io" target="_blank" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-orange-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-orange-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-orange-600 transition-colors">Versión Anterior</h4>
+                  <p class="text-xs text-gray-500 mt-1">Accede a la aplicación clásica</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-2 0c0 .993-.241 1.929-.668 2.754l-1.524-1.525a3.997 3.997 0 00.078-2.183l1.562-1.562C15.802 8.249 16 9.1 16 10zm-5.165 3.913l1.58 1.58A5.98 5.98 0 0110 16a5.976 5.976 0 01-2.516-.552l1.562-1.562a4.006 4.006 0 001.789.027zm-4.677-2.796a4.002 4.002 0 01-.041-2.08l-1.506-1.506a5.95 5.95 0 00-.633 2.383c0 .946.218 1.841.607 2.637l1.573-1.434zM6.918 6.55l1.562 1.562a3.997 3.997 0 012.183-.078L12.187 6.51A5.973 5.973 0 0010 6c-.946 0-1.841.218-2.637.607l-.445.943zm2.828-1.846a4.002 4.002 0 012.208 0l1.506-1.506a5.965 5.965 0 00-5.22 0l1.506 1.506z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-blue-600 transition-colors">Centro de Ayuda</h4>
+                  <p class="text-xs text-gray-500 mt-1">Tutoriales y documentación</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-purple-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M2 5a2 2 0 012-2h8a2 2 0 012 2v10a2 2 0 002 2H4a2 2 0 01-2-2V5zm3 1h6v4H5V6zm6 6H5v2h6v-2z" clip-rule="evenodd" />
+                    <path d="M15 7h1a2 2 0 012 2v5.5a1.5 1.5 0 01-3 0V9a1 1 0 00-1-1h-1v-1z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-purple-600 transition-colors">Blog</h4>
+                  <p class="text-xs text-gray-500 mt-1">Artículos y noticias del sector</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="contacto.html" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-teal-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-teal-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-teal-600 transition-colors">Contacto</h4>
+                  <p class="text-xs text-gray-500 mt-1">Página de contacto y soporte</p>
+                </div>
+              </div>
+            </a>
+            
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-amber-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-amber-600 transition-colors">Novedades y Updates</h4>
+                  <p class="text-xs text-gray-500 mt-1">Últimas actualizaciones del producto</p>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="block group">
+              <div class="flex items-start space-x-3">
+                <div class="flex-shrink-0 w-10 h-10 bg-rose-50 rounded-lg flex items-center justify-center">
+                  <svg class="w-5 h-5 text-rose-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-900 group-hover:text-rose-600 transition-colors">Webinars, Podcasts & Tutoriales</h4>
+                  <p class="text-xs text-gray-500 mt-1">Contenido audiovisual exclusivo</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 3: Comunidad y Contacto -->
+        <div>
+          <h3 class="text-sm font-semibold text-gray-600 uppercase tracking-wider mb-4">Comunidad y Contacto</h3>
+          <div class="space-y-4">
+            <!-- Información de contacto destacada -->
+            <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg p-4 border border-gray-200">
+              <div class="text-center">
+                <div class="w-12 h-12 bg-brand-secondary rounded-full flex items-center justify-center mx-auto mb-3">
+                  <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                  </svg>
+                </div>
+                <h4 class="text-sm font-medium text-gray-900 mb-2">¿Necesitas ayuda?</h4>
+                <p class="text-xs text-gray-600 mb-3">Nuestro equipo está listo para apoyarte</p>
+                <div class="space-y-2 text-xs">
+                  <p class="text-gray-700">
+                    <span class="font-medium">Tel:</span> +52 56 5896 2336
+                  </p>
+                  <p class="text-gray-700">
+                    <span class="font-medium">Email:</span> hola@apunto.io
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Enlaces adicionales -->
+            <div class="space-y-3">
+              <a href="https://www.unespressocargado.com/" target="_blank" class="block group">
+                <div class="flex items-center space-x-3 p-2 rounded-lg hover:bg-gray-50 transition-colors">
+                  <div class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center">
+                    <svg class="w-4 h-4 text-orange-600" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M12.395 2.553a1 1 0 00-1.45-.385c-.345.23-.614.558-.822.88-.214.33-.403.713-.57 1.116-.334.804-.614 1.768-.84 2.734a31.365 31.365 0 00-.613 3.58 2.64 2.64 0 01-.945-1.067c-.328-.68-.398-1.534-.398-2.654A1 1 0 005.05 6.05 6.981 6.981 0 003 11a7 7 0 1011.95-4.95c-.592-.591-.98-.985-1.348-1.467-.363-.476-.724-1.063-1.207-2.03zM12.12 15.12A3 3 0 017 13s.879.5 2.5.5c0-1 .5-4 1.25-4.5.5 1 .786 1.293 1.371 1.879A2.99 2.99 0 0113 13a2.99 2.99 0 01-.879 2.121z" clip-rule="evenodd" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-900 group-hover:text-orange-600 transition-colors">Un Espresso Cargado</p>
+                    <p class="text-xs text-gray-500">Podcast del freight forwarding</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<a href="sobre-nosotros.html" class="text-gray-900 hover:text-opacity-80 transition-colors duration-200 font-medium">Sobre nosotros</a>
+
+
+</nav>
+<nav class='flex items-center space-x-4'>
+
+
+<div class="flex items-center space-x-3">
+  <a href="https://control.apunto.io" class="text-gray-900 hover:text-opacity-80 transition-colors duration-200 font-medium">Ingresar</a>
+  <a href="agenda-demo.html" class="bg-brand-secondary text-white px-6 py-2 rounded-full font-semibold text-sm hover:bg-opacity-90 transition-all duration-200 shadow-sm hover:shadow-md" data-navbar-scroll-target="demoButton">Solicitar demo</a>
+</div>
+
+</nav>
+</div>
+<section class='nav-user-controls flex items-center lg:hidden'>
+<button aria-label='Open menu' class='p-2 rounded-md text-gray-900 transition-colors' data-action='click-&gt;toggle#toggle touch-&gt;toggle#toggle' data-navbar-scroll-target='hamburgerButton' id='sidebar-open' type='button'>
+<svg class='w-6 h-6' fill='none' stroke-width='1.5' stroke='currentColor' viewbox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+<path d='M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5' stroke-linecap='round' stroke-linejoin='round'></path>
+</svg>
+</button>
+</section>
+</div>
+</div>
+<div class='lg:hidden hidden' data-toggle-target='toggleable'>
+<div class='bg-white border-t border-gray-200 shadow-lg text-gray-900'>
+<div class='px-container-mobile py-4 space-y-6'>
+<nav class='space-y-4'>
+<h3 class='text-sm font-semibold text-gray-600 uppercase tracking-wider'>Navegación</h3>
+<div class='space-y-3'>
+
+<a href="#" class="block text-gray-900 hover:text-gray-700 transition-colors duration-200 font-medium py-2">Producto</a>
+<a href="#" class="block text-gray-900 hover:text-gray-700 transition-colors duration-200 font-medium py-2">Soluciones</a>
+<a href="recursos.html" class="block text-gray-900 hover:text-gray-700 transition-colors duration-200 font-medium py-2">Recursos</a>
+<a href="#" class="block text-gray-900 hover:text-gray-700 transition-colors duration-200 font-medium py-2">Blog</a>
+<a href="sobre-nosotros.html" class="block text-gray-900 hover:text-gray-700 transition-colors duration-200 font-medium py-2">Sobre nosotros</a>
+</div>
+</nav>
+<nav class='space-y-4 border-t border-gray-200 pt-4'>
+<h3 class='text-sm font-semibold text-gray-600 uppercase tracking-wider'>Acceso</h3>
+<div class='space-y-3'>
+<a href="https://control.apunto.io" class="block text-gray-900 hover:text-gray-700 transition-colors duration-200 font-medium py-2">Ingresar</a>
+<a href="agenda-demo.html" class="block bg-brand-secondary text-white px-6 py-3 rounded-full font-semibold text-sm hover:bg-opacity-90 transition-all duration-200 shadow-sm hover:shadow-md text-center mt-4">Solicitar demo</a>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</nav>
+
+
+
+
+<main class="bg-white">
+
+  
+  
+  
+  <section class="bg-brand-secondary text-white pt-24 pb-20 lg:pt-28 lg:pb-24">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="inline-flex items-center gap-2 text-brand-cta text-sm font-semibold tracking-wider uppercase mb-5">
+          <i class="fa-regular fa-comments"></i> Contacto
+        </span>
+
+        <p class="text-4xl lg:text-6xl font-bold tracking-tight text-balance mb-5">
+          Hablemos de tu operación
+        </p>
+
+        <p class="text-lg lg:text-xl text-white/80 leading-relaxed max-w-2xl mx-auto mb-8">
+          ¿Tienes dudas sobre precios o sobre cómo mover tu operación sin frenarla? Te responde un
+          especialista en logística, en español y con equipo en México.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-white/80">
+          <span class="inline-flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand-cta"></i> Equipo en México</span>
+          <span class="inline-flex items-center gap-2"><i class="fa-solid fa-comment text-brand-cta"></i> Soporte en español</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  
+  
+  <section class="bg-gray-50 py-16 lg:py-24">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-8 lg:gap-12">
+
+        
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 sm:p-8 lg:p-10">
+            <h2 class="text-2xl font-bold text-gray-900 mb-1">Envíanos un mensaje</h2>
+            <p class="text-gray-500 mb-8">Cuéntanos qué necesitas resolver y te buscamos pronto.</p>
+
+            <form class="space-y-5" data-controller="form" data-action="turbo:submit-start-&gt;form#submitStart turbo:submit-end-&gt;form#submitEnd">
+              
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="name" class="block text-sm font-medium text-gray-700 mb-1.5">Nombre completo</label>
+                  <input type="text" id="name" name="name" placeholder="Tu nombre" class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary/30" />
+                </div>
+                <div>
+                  <label for="company" class="block text-sm font-medium text-gray-700 mb-1.5">Empresa</label>
+                  <input type="text" id="company" name="company" placeholder="Nombre de tu empresa" class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary/30" />
+                </div>
+              </div>
+
+              <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-1.5">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="tu@empresa.com" class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary/30" />
+              </div>
+
+              <div>
+                <label for="subject" class="block text-sm font-medium text-gray-700 mb-1.5">Asunto</label>
+                <select id="subject" name="subject" class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary/30"><option value="general">Consulta general</option><option value="demo">Solicitar demo</option><option value="pricing">Información de precios</option><option value="support">Soporte técnico</option><option value="other">Otro</option></select>
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-medium text-gray-700 mb-1.5">Mensaje</label>
+                <textarea id="message" name="message" rows="5" placeholder="Cuéntanos en qué podemos ayudarte..." class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary/30"></textarea>
+              </div>
+
+              
+
+              <p class="text-center text-xs text-gray-400">
+                <i class="fa-solid fa-lock mr-1"></i> Tus datos están seguros. No compartimos tu información.
+              </p>
+            </form>
+          </div>
+        </div>
+
+        
+        <div class="lg:col-span-5 space-y-4">
+          <a href="mailto:hola@apunto.io" class="flex items-start gap-4 bg-white rounded-2xl border border-gray-200 p-6 ap-card-hover" data-analytics-event="contact" data-analytics-props='{"page":"contacto","cta":"email_card"}'>
+            <div class="w-11 h-11 flex-shrink-0 rounded-xl bg-pink-100 text-brand-primary flex items-center justify-center text-lg">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900">Email</h3>
+              <p class="text-sm text-gray-500 mb-1">Si quieres extenderte o mandarnos documentos.</p>
+              <span class="text-brand-primary font-semibold text-sm">hola@apunto.io</span>
+            </div>
+          </a>
+
+          <button type="button" class="w-full text-left flex items-start gap-4 bg-white rounded-2xl border border-gray-200 p-6 ap-card-hover cursor-pointer" data-action="click->whatsapp-widget#open" data-analytics-event="contact" data-analytics-props='{"page":"contacto","cta":"whatsapp_card"}'>
+            <div class="w-11 h-11 flex-shrink-0 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-lg">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900">WhatsApp</h3>
+              <p class="text-sm text-gray-500 mb-1">Lo más rápido si traes una duda concreta.</p>
+              <span class="text-emerald-600 font-semibold text-sm">Iniciar conversación</span>
+            </div>
+          </button>
+
+          <a href="tel:+525658962336" class="flex items-start gap-4 bg-white rounded-2xl border border-gray-200 p-6 ap-card-hover" data-analytics-event="contact" data-analytics-props='{"page":"contacto","cta":"phone_card"}'>
+            <div class="w-11 h-11 flex-shrink-0 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900">Teléfono</h3>
+              <p class="text-sm text-gray-500 mb-1">Lun a Vie, 9:00–18:00 (centro de México).</p>
+              <span class="text-blue-600 font-semibold text-sm">+52 56 5896 2336</span>
+            </div>
+          </a>
+
+          <div class="flex items-start gap-4 bg-white rounded-2xl border border-gray-200 p-6">
+            <div class="w-11 h-11 flex-shrink-0 rounded-xl bg-gray-100 text-gray-600 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900">Ubicación</h3>
+              <p class="text-sm text-gray-500">Monterrey, Nuevo León. Trabajamos con freight forwarders de todo el país.</p>
+            </div>
+          </div>
+
+          
+          <div class="bg-brand-secondary text-white rounded-2xl p-6">
+            <h3 class="font-bold text-lg mb-1">¿Prefieres verlo con tu propia operación?</h3>
+            <p class="text-sm text-white/70 mb-4">Son 30 minutos, gratis y sin compromiso, viendo tu caso.</p>
+            <a href="agenda-demo.html" class="inline-flex items-center gap-2 bg-brand-cta text-brand-secondary px-5 py-2.5 rounded-lg font-semibold hover:opacity-90 transition-opacity" data-analytics-event="demo_request" data-analytics-props="{&quot;page&quot;:&quot;contact&quot;,&quot;cta&quot;:&quot;sidebar_book_demo&quot;}">
+              <i class="fa-regular fa-calendar-check"></i> Agendar demo
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  
+  
+  
+<section class="bg-gray-50 border-y border-gray-200 py-12 sm:py-16 lg:py-24">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <p class="text-center text-sm font-medium text-gray-500 mb-8">
+      Empresas que ya operan así
+    </p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto items-center justify-items-center">
+      <img src="images/landing/logo_cliente_2.webp" alt="Cliente de logística (1)" class="h-10 sm:h-11 w-auto max-w-full object-contain opacity-90" />
+      <img src="images/landing/logo_cliente_3.webp" alt="Cliente de logística (2)" class="h-10 sm:h-11 w-auto max-w-full object-contain opacity-90" />
+      <img src="images/landing/logo_cliente_4.webp" alt="Cliente de logística (3)" class="h-10 sm:h-11 w-auto max-w-full object-contain opacity-90" />
+      <img src="images/landing/logo_cliente_5.webp" alt="Incafosa" class="h-10 sm:h-11 w-auto max-w-full object-contain opacity-90" />
+    </div>
+  </div>
+</section>
+
+
+  
+  
+  
+  <section class='bg-white py-12 md:py-20 px-4 md:px-0'>
+<div class='mx-auto max-w-screen-xl'>
+<div class='text-center mb-12'>
+<h2 class='text-h2 font-500 text-blue-900 mb-4'>
+Preguntas Frecuentes
+</h2>
+<p class='text-p2 text-gray-700'>
+Resolvemos las dudas que seguramente tienes antes de dar el paso
+</p>
+</div>
+<div class='max-w-4xl mx-auto'>
+<div class='space-y-4'>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Qué software es mejor para freight forwarders en México?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+El que hable tu idioma y entienda cómo operas aquí. Con Apunto trabajas con un sistema mexicano, hecho para forwarders mexicanos: cubre tu operación de punta a punta —facturación incluida, sin depender de un sistema externo—, lo implementas rápido y tu equipo lo entiende sin fricción, seas cinco personas o cien. Por eso más de 80 freight forwarders en México ya operan así.
+</p>
+</div>
+</div>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Por qué necesito un sistema si ya tengo Excel y WhatsApp?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+Con Excel y WhatsApp llegas lejos, pero llega el punto en que tu operación crece más rápido que tus archivos. Con un sistema sabes en qué ganas sin perseguir hojas ni historiales de chat, tienes tus documentos y tareas en un mismo lugar, y conservas un historial operativo ordenado al que vuelves cuando lo necesitas. Es lo que te permite tomar la siguiente operación sin dudar.
+</p>
+</div>
+</div>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Cómo puedo tener control operativo sin depender de Excel?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+Viendo cada embarque, sus documentos, sus márgenes y su estatus en tiempo real. Así dejas atrás las hojas de cálculo sin perder ni el control operativo ni el financiero de tu negocio.
+</p>
+</div>
+</div>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Qué módulos incluye Apunto?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+Más que módulos sueltos, tienes tu operación completa y conectada entre sí: embarques, cotizaciones, profit por embarque, control financiero, documentos, historial por cliente y tablero operativo. No es un parche para un pendiente puntual, es el lugar donde vives tu día a día. Puedes revisarlos a detalle en apunto.com/demo.
+</p>
+</div>
+</div>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Apunto reemplaza mi sistema actual?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+No necesariamente: te quedas con lo que ya te funciona. Puedes conectar tus sistemas contables como Contpaq, Alegra o Facturama, y complementar tu gestión de ventas en Pipedrive o Actiun. Y si hoy no tienes ningún sistema, entonces tienes desde el inicio el núcleo de tu operación.
+</p>
+</div>
+</div>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Cuánto cuesta Apunto por usuario?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+Pagas según el tamaño de tu operación, y accedes a precios preferenciales si te comprometes a 2 o 3 años. No pagas costos ocultos ni comisiones por operación. Escríbenos y recibes una cotización hecha para el número de usuarios y las necesidades reales de tu equipo.
+</p>
+</div>
+</div>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Cuántos usuarios puede tener?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+Los que necesites. Puedes empezar con solo 3 personas y sumar usuarios conforme crezca tu operación, hasta pasar de 100 sin cambiar de herramienta en el camino.
+</p>
+</div>
+</div>
+<div class='border border-gray-200 rounded-lg' data-controller='faq-item'>
+<button class='w-full text-left flex justify-between items-center cursor-pointer p-6' data-action='click-&gt;faq-item#toggle'>
+<span class='text-18 font-500 text-blue-900'>
+¿Puedo cancelar cuando quiera?
+</span>
+<svg class='w-5 h-5 transform transition-transform text-gray-500' fill='currentColor' viewBox='0 0 20 20'>
+<path d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z'></path>
+</svg>
+</button>
+<div class='px-6 pb-6 text-gray-700 hidden' data-faq-item-target='content'>
+<p>
+Sí. Con el plan mensual cancelas cuando quieras, sin ataduras. Y si decides quedarte a largo plazo, obtienes precios preferenciales al sumarte al programa de crecimiento del freight forwarder mexicano.
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+</main>
+<footer class="bg-white border-t border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div style="display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: flex-start;">
+      
+      <div style="flex: 0 0 300px; max-width: 360px;">
+        <a href="home.html" class="inline-block mb-4">
+          <img src="images/brand/apunto_logo.svg" alt="Apunto Logo" class="h-8 w-auto" />
+        </a>
+        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+          Software para freight forwarders 100% en la nube, intuitivo para hacer más ágil y flexible a tu equipo operativo. Te decimos si tu operación es negocio o no.
+        </p>
+        <div class="space-y-2 text-sm text-gray-600">
+          <p>Monterrey, Nuevo León, MX</p>
+          <p>Tel. +52 56 5896 2336</p>
+          <p>hola@apunto.io</p>
+        </div>
+      </div>
+
+      
+      <div style="flex: 1; min-width: 150px;">
+        <h4 class="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-4">Producto</h4>
+        <ul style="list-style: none; padding: 0; margin: 0;" class="space-y-3 text-sm">
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Tablero de Control</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Centro de Costos</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Expediente Documental</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Automatización</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Facturación CFDI 4.0</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Agente IA</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Integraciones</a></li>
+        </ul>
+      </div>
+
+      
+      <div style="flex: 1; min-width: 150px;">
+        <h4 class="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-4">Soluciones</h4>
+        <ul style="list-style: none; padding: 0; margin: 0;" class="space-y-3 text-sm">
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Control de Rentabilidad</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Visibilidad Completa</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Trazabilidad Financiera</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Control Proactivo</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Rastreo de Contenedores</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Comercial, Pricing y Operaciones</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Finanzas para Freight Forwarders</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Freight Forwarders</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Software para Freight Forwarders México</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Comparativa de Software</a></li>
+        </ul>
+      </div>
+
+      
+      <div style="flex: 1; min-width: 150px;">
+        <h4 class="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-4">Recursos</h4>
+        <ul style="list-style: none; padding: 0; margin: 0;" class="space-y-3 text-sm">
+          <li><a href="agenda-demo.html" class="text-gray-600 hover:text-brand-secondary transition-colors">Agendar Demo</a></li>
+          <li><a href="https://control.apunto.io/" target="_blank" class="text-gray-600 hover:text-brand-secondary transition-colors">Iniciar Sesión</a></li>
+          <li><a href="https://app.apunto.io" target="_blank" class="text-gray-600 hover:text-brand-secondary transition-colors">Ingresar Versión Anterior</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Casos de Éxito</a></li>
+          <li><a href="recursos.html" class="text-gray-600 hover:text-brand-secondary transition-colors">Centro de Recursos</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Glosario</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Centro de Ayuda</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Blog</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Webinars, Podcasts y Videos</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Recursos de Marca</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Sistema de Diseño</a></li>
+        </ul>
+      </div>
+    </div>
+
+    
+    <div class="border-t border-gray-100 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex flex-col md:flex-row items-center gap-4 text-sm text-gray-600">
+        <span>© 2026 Apunto. Todos los derechos reservados.</span>
+        <span class="hidden md:inline">·</span>
+        <span class="flex items-center gap-1">
+          Diseñado y pensado 💙 para el Agente de Carga mexicano 🇲🇽
+        </span>
+      </div>
+      <div class="flex items-center gap-6 text-sm">
+        <a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Privacidad</a>
+        <a href="#" class="text-gray-600 hover:text-brand-secondary transition-colors">Términos</a>
+        <a href="https://www.unespressocargado.com/" target="_blank" class="text-gray-600 hover:text-brand-secondary transition-colors">Un Espresso Cargado</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script>
+    // Sin Stimulus, replicamos las pestañas del hero: cada una carga su
+    // animación Lottie, igual que hero_tabs_controller.js
+    (function () {
+      var ANIMS = {
+        profit:   "/animations/hero_01.json",
+        quoter:   "/animations/hero_02.json",
+        docs:     "/animations/hero_03.json",
+        workflow: "/animations/hero_04.json"
+      };
+      var player = document.querySelector('[data-hero-tabs-target="player"]');
+      var tabs = document.querySelectorAll('[data-hero-tabs-target="tab"]');
+      if (!player || !tabs.length) return;
+
+      function activar(tab) {
+        tabs.forEach(function (t) {
+          var activo = t === tab;
+          t.classList.toggle('bg-brand-cta', activo);
+          t.classList.toggle('bg-brand-cta-dark', !activo);
+          var barra = t.querySelector('.indicator-bar');
+          if (barra) barra.style.width = activo ? '100%' : '0px';
+        });
+        var src = ANIMS[tab.dataset.animation];
+        if (src) { player.setAttribute('src', src); if (player.load) player.load(src); }
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function (e) { e.preventDefault(); activar(t); });
+      });
+    })();
+
+    // Preguntas frecuentes: cada pregunta abre y cierra su respuesta,
+    // y la flechita gira (faq_item_controller.js)
+    (function () {
+      document.querySelectorAll('[data-controller~="faq-item"]').forEach(function (item) {
+        var boton = item.querySelector('button');
+        var contenido = item.querySelector('[data-faq-item-target="content"]');
+        if (!boton || !contenido) return;
+        var icono = boton.querySelector('svg');
+        boton.addEventListener('click', function () {
+          var cerrado = contenido.classList.contains('hidden');
+          contenido.classList.toggle('hidden', !cerrado);
+          if (icono) icono.style.transform = cerrado ? 'rotate(180deg)' : 'rotate(0deg)';
+        });
+      });
+    })();
+
+    // Sección "Pregúntale a la IA": al elegir una pregunta cambia la
+    // respuesta y la burbuja; los botones abren la IA con el prompt.
+    (function () {
+      var raiz = document.querySelector('[data-controller~="ai-summary"]');
+      if (!raiz) return;
+      var chips     = raiz.querySelectorAll('[data-ai-summary-target="chip"]');
+      var respuestas = raiz.querySelectorAll('[data-ai-summary-target="answer"]');
+      var burbuja   = raiz.querySelector('[data-ai-summary-target="question"]');
+      var promptActual = '';
+
+      var PROVEEDORES = {
+        chatgpt:    function (p) { return 'https://chatgpt.com/?hints=search&q=' + p; },
+        claude:     function (p) { return 'https://claude.ai/new?q=' + p; },
+        perplexity: function (p) { return 'https://www.perplexity.ai/search?q=' + p; },
+        grok:       function (p) { return 'https://grok.com/?q=' + p; },
+        gemini:     function (p) { return 'https://www.google.com/search?udm=50&hl=es&gl=mx&q=' + p; }
+      };
+
+      function seleccionar(i) {
+        var chip = null;
+        chips.forEach(function (c) {
+          var activo = Number(c.dataset.index) === i;
+          c.classList.toggle('ai-chip-active', activo);
+          c.setAttribute('aria-pressed', activo ? 'true' : 'false');
+          if (activo) chip = c;
+        });
+        if (!chip) return;
+        promptActual = chip.dataset.prompt || '';
+        respuestas.forEach(function (a) {
+          a.classList.toggle('hidden', Number(a.dataset.index) !== i);
+        });
+        if (burbuja) burbuja.textContent = chip.dataset.question;
+      }
+
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () { seleccionar(Number(c.dataset.index)); });
+      });
+
+      raiz.querySelectorAll('[data-provider]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var url = PROVEEDORES[b.dataset.provider];
+          if (url && promptActual) {
+            window.open(url(encodeURIComponent(promptActual)), '_blank', 'noopener,noreferrer');
+          }
+        });
+      });
+
+      seleccionar(0);
+    })();
+
+    // Acordeón de la sección "Creces tu operación": al hacer clic en una
+    // tarjeta se abre su texto y cambia la imagen (scale_cx_controller.js)
+    (function () {
+      var raiz = document.querySelector('[data-controller~="scale-cx"]');
+      if (!raiz) return;
+      var slides    = raiz.querySelectorAll('[data-scale-cx-target="slide"]');
+      var contenidos = raiz.querySelectorAll('[data-scale-cx-target="content"]');
+      var imagenes  = raiz.querySelectorAll('[data-scale-cx-target="image"]');
+
+      function mostrar(n) {
+        slides.forEach(function (s, i) { s.classList.toggle('active', i + 1 === n); });
+        contenidos.forEach(function (c) {
+          c.classList.toggle('active', parseInt(c.dataset.slide, 10) === n);
+        });
+        imagenes.forEach(function (img) {
+          img.classList.toggle('active', parseInt(img.dataset.slide, 10) === n);
+        });
+      }
+
+      slides.forEach(function (s) {
+        s.addEventListener('click', function (e) {
+          e.preventDefault();
+          mostrar(parseInt(s.dataset.slide, 10));
+        });
+      });
+
+      mostrar(1);
+    })();
+
+    // Estado del navbar arriba de la home: fondo azul marino y logo blanco
+    (function () {
+      var nav = document.querySelector('nav.fixed');
+      if (!nav || !false) return;
+      nav.classList.remove('bg-white', 'text-gray-900', 'shadow-md');
+      nav.classList.add('bg-brand-secondary', 'text-white');
+      var white = nav.querySelector('.logo-white');
+      var dark  = nav.querySelector('.logo-dark');
+      if (white) white.classList.remove('hidden');
+      if (dark)  dark.classList.add('hidden');
+      nav.querySelectorAll('.hidden.lg\\:flex > nav a, .hidden.lg\\:flex > nav button').forEach(function (el) {
+        if (el.hasAttribute('data-navbar-scroll-target')) return;
+        el.classList.remove('text-gray-900');
+        el.classList.add('text-white');
+      });
+      // El botón "Solicitar demo" se invierte a blanco sobre el hero oscuro
+      var demo = nav.querySelector('[data-navbar-scroll-target="demoButton"]');
+      if (demo) {
+        demo.classList.remove('bg-brand-secondary', 'text-white');
+        demo.classList.add('bg-white', 'text-brand-secondary');
+      }
+    })();
+  </script>
+</body>
+</html>
